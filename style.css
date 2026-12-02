@@ -1,0 +1,28 @@
+@charset "UTF-8";
+
+:root {
+    /* Identidade visual */
+    --cor-principal: #536346;
+    --cor-secundaria: #72805E;
+    --cor-titulo: #343D32;
+
+    /* Fundos */
+    --fundo-principal: #FAF9F5;
+    --fundo-beneficios: #F0F1E9;
+    --fundo-tratamentos: #F2F2EA;
+    --fundo-sobre: #E9ECDF;
+
+    /* Textos */
+    --texto-principal: #343D32;
+    --texto-secundario: #65695E;
+    --texto-claro: #FFFFFF;
+
+    /* Detalhes */
+    --cor-icones: #64764F;
+    --cor-bordas: #C8CEBD;
+}
+
+body {
+    background-color: var(--fundo-principal);
+    color: var(--texto-principal);
+}

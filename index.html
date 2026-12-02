@@ -5,6 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ana Freixo - Massoterapeuta</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="images/icons/leaf.svg">
 </head>
 
 <body>
@@ -12,34 +14,34 @@
         <p>UM MOMENTO SEU. UM CUIDADO QUE TRANSFORMA.</p>
     </div>
     <header>
-        <img src="" alt="folha">
+        <img src="images/icons/flower-lotus.svg" alt="">
         <h2>Ana Freixo</h2>
         <p>Cuidado, acolhimento e bem-estar em cada detalhe.</p>
 
         <nav>
             <ul>
-                <li><a href="#">Início</a></li>
-                <li><a href="#">Sobre mim</a></li>
-                <li><a href="#">Tratamentos</a></li>
-                <li><a href="#">A experiência</a></li>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#sobre-mim">Sobre mim</a></li>
+                <li><a href="#tratamentos">Tratamentos</a></li>
+                <li><a href="#experiencia">A experiência</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
-        <section class="hero">
+        <section id="inicio">
             <p>CUIDADO QUE VEM DO TOQUE</p>
             <h1>Seu corpo merece cuidado. Sua alma, um respiro.</h1>
             <p>Massoterapia e estética com um olhar acolhedor para você. Desacelere, reconecte-se e sinta o bem-estar
                 florescer.</p>
             <p class="destaque">NATURALMENTE, VOCÊ.</p>
-            <a href="#">Quero meu momento</a>
-            <p>Conhecer os tratamentos</p>
+            <a href="#formulario">Quero meu momento</a>
+            <a href="#tratamentos">Conhecer os tratamentos</a>
 
             <img src="" alt="imagem destaque">
 
             <div class="destaque2">
-                <img src="" alt="flor aberta">
+                <img src="images/icons/flower-lotus.svg" alt="">
                 <h3>Presença em cada toque</h3>
                 <p>Cuidado feito especialmente para você.</p>
             </div>
@@ -47,21 +49,21 @@
             <p>Carinho em cada atendimento</p>
 
             <div class="rodape-intro">
-                <img src="" alt="folha">
+                <img src="images/icons/leaf.svg" alt="">
                 <p>Atendimento humanizado</p>
 
-                <img src="" alt="flor aberta">
+                <img src="images/icons/flower-lotus.svg" alt="">
                 <p>Cuidado personalizado</p>
 
-                <img src="" alt="gota">
+                <img src="images/icons/droplets.svg" alt="">
                 <p>Equilíbrio para corpo e mente</p>
 
-                <img src="" alt="estrela">
+                <img src="images/icons/star.svg" alt="">
                 <p>Um espaço de acolhimento</p>
             </div>
         </section>
 
-        <section class="tratamentos">
+        <section id="tratamentos">
             <p>SEU BEM-ESTAR, EM BOAS MÃOS</p>
 
             <h2>Um cuidado para cada momento.</h2>
@@ -71,7 +73,7 @@
             <div class="planos">
 
                 <article class="plano">
-                    <img src="" alt="flor aberta">
+                    <img src="images/icons/flower-lotus.svg" alt="">
                     <p>01</p>
                     <p>PAUSA & EQUILÍBRIO</p>
                     <h3>Massagem relaxante</h3>
@@ -80,7 +82,7 @@
                 </article>
 
                 <article class="plano">
-                    <img src="" alt="gota">
+                    <img src="images/icons/droplets.svg" alt="">
                     <p>02</p>
                     <p>LEVEZA & BEM-ESTAR</p>
                     <h3>Drenagem linfática</h3>
@@ -89,7 +91,7 @@
                 </article>
 
                 <article class="plano">
-                    <img src="" alt="folha">
+                    <img src="images/icons/leaf.svg" alt="">
                     <p>03</p>
                     <p>ALÍVIO & CUIDADO</p>
                     <h3>Massagem terapêutica</h3>
@@ -99,12 +101,12 @@
 
             </div>
 
-            <p>Não sabe por onde começar? <a href="">Vamos descobrir juntas.</a></p>
+            <p>Não sabe por onde começar? <a href="#formulario">Vamos descobrir juntas.</a></p>
         </section>
 
-        <section class="sobre-mim">
+        <section id="sobre-mim">
             <div class="logo">
-                <img src="" alt="flor aberta">
+                <img src="images/icons/flower-lotus.svg" alt="">
                 <h3>Cuidar é estar presente.</h3>
                 <p>Ana Freixo - Massoterapeuta</p>
             </div>
@@ -128,10 +130,10 @@
                 Sem pressa. Com acolhimento.
             </p>
 
-            <a href="">Vamos conversar</a>
+            <a href="#formulario">Vamos conversar</a>
         </section>
 
-        <section class="experiencia">
+        <section id="experiencia">
             <p>DO PRIMEIRO CONTATO AO ÚLTIMO SUSPIRO</p>
 
             <h2>Sua pausa começa aqui.</h2>
@@ -176,7 +178,7 @@
         </section>
 
         <section class="agendamento">
-            <img src="" alt="folha">
+            <img src="images/icons/leaf.svg" alt="">
             <p>PERMITA-SE ESSE MOMENTO</p>
             <h2>O próximo cuidado pode ser o seu.</h2>
             <p>
@@ -186,7 +188,7 @@
 
             <a href="#formulario">Solicitar meu agendamento</a>
 
-            <div class="formulario">
+            <div id="formulario">
                 <h3>Vamos combinar seu momento?</h3>
                 <p>Preencha para preparar uma mensagem. Informe o e-mail da profissional no seu aplicativo antes de
                     enviar.
@@ -195,14 +197,10 @@
                 <form>
                     <label for="nome">Qual seu nome?</label>
                     <input type="text" id="nome" name="nome">
-                </form>
 
-                <form>
                     <label for="email">Qual seu e-mail?</label>
                     <input type="email" id="email" name="email">
-                </form>
 
-                <form>
                     <label for="tratamento">Qual o tratamento desejado?</label>
                     <select id="tratamento" name="tratamento">
                         <option>Massagem relaxante</option>
@@ -210,24 +208,22 @@
                         <option>Massagem terapêutica</option>
                         <option>Gostaria de uma orientação</option>
                     </select>
-                </form>
 
-                <form>
-                    <label for="data">dd/mm/aaaa</label>
+                    <label for="data">Qual data você prefere?</label>
                     <input type="date" id="data" name="data">
-                </form>
 
-                <button type="submit">Preparar solicitação por e-mail -></button>
+                    <button type="submit">Preparar solicitação por e-mail -></button>
+                </form>
             </div>
         </section>
     </main>
 
     <footer>
-        <h3><a href="#">Ana Freixo</a></h3>
+        <h3><a href="#inicio">Ana Freixo</a></h3>
 
         <p>Massoterapia & estética · Cuidado em cada detalhe.</p>
 
-        <p><a href="#">Feito para o seu bem-estar ↑</a></p>
+        <p><a href="#inicio">Feito para o seu bem-estar ↑</a></p>
     </footer>
 </body>
 
