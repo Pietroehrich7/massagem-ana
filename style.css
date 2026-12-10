@@ -1,4 +1,5 @@
 @charset "UTF-8";
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@400;500;600;700&display=swap');
 
 :root {
     /* Identidade visual */
@@ -20,9 +21,20 @@
     /* Detalhes */
     --cor-icones: #64764F;
     --cor-bordas: #C8CEBD;
+
+    /* Tipografia */
+    --fonte-titulos: 'Cormorant Garamond', serif;
+    --fonte-textos: 'Montserrat', sans-serif;
 }
 
 body {
     background-color: var(--fundo-principal);
     color: var(--texto-principal);
+}
+
+main h1,
+main h2,
+main h3 {
+    font-family: var(--fonte-titulos);
+    color: var(--cor-titulo);
 }
