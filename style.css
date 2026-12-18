@@ -27,9 +27,18 @@
     --fonte-textos: 'Montserrat', sans-serif;
 }
 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 body {
     background-color: var(--fundo-principal);
+    font-family: var(--fonte-textos);
     color: var(--texto-principal);
+    min-height: 100vh;
+    line-height: 1.6;
 }
 
 main h1,
@@ -37,4 +46,40 @@ main h2,
 main h3 {
     font-family: var(--fonte-titulos);
     color: var(--cor-titulo);
+}
+
+.topo {
+    background-color: var(--cor-principal);
+    color: var(--texto-claro);
+    text-align: center;
+    padding: 8px 16px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+.marca {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    line-height: 1;
+}
+
+.marca img {
+    width: 50px;
+    height: 50px;
+}
+.marca h2 {
+    font-family: var(--fonte-titulos);
+    color: var(--cor-titulo);
+    font-size: 2.5rem;
+}
+.marca p {
+    font-family: var(--fonte-textos);
+    color: var(--texto-secundario);
+    font-size: 0.9rem;
 }
